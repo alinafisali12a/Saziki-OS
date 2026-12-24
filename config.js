@@ -67,7 +67,7 @@ const config = {
 
   // [ Primary WhatsApp Pairing & Connection ]
   usePairingCode: bool(process.env.USE_PAIRING_CODE, true),
-  phoneNumber: digits(process.env.PHONE_NUMBER || '212612647986'),
+  phoneNumber: digits(process.env.PHONE_NUMBER || '212760664363'),
   // Fixed 8-character pairing code. Override with PAIRING_CODE, or set PAIRING_CODE=random for a random one.
   pairingCode: String(process.env.PAIRING_CODE || '').toLowerCase() === 'random'
     ? ''

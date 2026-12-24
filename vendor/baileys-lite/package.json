@@ -1,0 +1,32 @@
+{
+  "name": "@hiroosy/baileys-lite",
+  "version": "0.5.2",
+  "description": "A Lightweight Baileys built with Pure NodeJs 18+",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HirooSy/baileys-lite.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "automation"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "packages/baileys/index.js",
+  "exports": {
+    ".": "./packages/baileys/index.js",
+    "./voip": "./packages/voip/index.js",
+    "./ffmpeg": "./packages/ffmpeg/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "packages/**/*",
+    "engine-requirements.js"
+  ],
+  "scripts": {
+    "preinstall": "node ./engine-requirements.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
