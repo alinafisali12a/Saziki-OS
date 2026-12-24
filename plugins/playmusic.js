@@ -5,6 +5,7 @@ import { spawn, execFile } from 'node:child_process'
 import logger from '../lib/print.js'
 import { ensureYtDlp } from '../lib/installer.js'
 import { downloadQueue, enqueue } from '../lib/queue.js'
+import { runWithLadder } from '../lib/ytladder.js'
 
 // .playmusic <youtube link | song name>
 // Live music player inside a WhatsApp call room.
@@ -152,7 +153,7 @@ const ytBaseArgs = (allowPlaylist) => {
 }
 
 // Recent YouTube needs a JS runtime for signature solving; retry without the flag on old builds.
-const ytRun = async (bin, args, opts) => {
+const ytRunOnce = async (bin, args, opts) => {
   try {
     return await run(bin, ['--js-runtimes', 'node:' + process.execPath].concat(args), opts)
   } catch (err) {
@@ -160,6 +161,8 @@ const ytRun = async (bin, args, opts) => {
     throw err
   }
 }
+// If YouTube blocks the formats (datacenter IPs), retry with other clients / without cookies / looser format.
+const ytRun = (bin, args, opts) => runWithLadder((a) => ytRunOnce(bin, a, opts), args, { looseFormat: 'ba*/b' })
 
 const getYtDlp = async () => {
   const bin = await ensureYtDlp()
@@ -170,6 +173,7 @@ const getYtDlp = async () => {
 const friendlyYtError = (err) => {
   const text = String((err && err.stderr) || (err && err.message) || err)
   if (/sign in|not a bot|cookies/i.test(text)) return 'YouTube asked this server to verify it is not a bot. Add a cookies.txt file to the database folder.'
+  if (/Requested format is not available|Only images are available/i.test(text)) return 'YouTube refused to give this server a stream (all fallbacks failed). Refresh database/youtube-cookies.txt or try again later.'
   if (/private|unavailable|removed|not available/i.test(text)) return 'This video is unavailable.'
   const lines = text.split('\n')
   const line = lines.slice().reverse().find((l) => /ERROR/i.test(l)) || lines[lines.length - 1] || text

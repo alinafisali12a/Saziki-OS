@@ -4,6 +4,7 @@ import crypto from 'node:crypto'
 import { execFile } from 'node:child_process'
 import logger from '../lib/print.js'
 import { downloadQueue, enqueue } from '../lib/queue.js'
+import { runWithLadder } from '../lib/ytladder.js'
 import {
   requireVoip,
   attachCallEvents,
@@ -98,7 +99,7 @@ const ytBaseArgs = () => {
   if (cookies) args.push('--cookies', cookies)
   return args
 }
-const ytRun = async (ytdlp, args, opts) => {
+const ytRunOnce = async (ytdlp, args, opts) => {
   try {
     return await run(ytdlp, ['--js-runtimes', `node:${process.execPath}`, ...args], opts)
   } catch (err) {
@@ -106,6 +107,8 @@ const ytRun = async (ytdlp, args, opts) => {
     throw err
   }
 }
+// If YouTube blocks the formats (datacenter IPs), retry with other clients / without cookies / looser format.
+const ytRun = (ytdlp, args, opts) => runWithLadder((a) => ytRunOnce(ytdlp, a, opts), args, { looseFormat: 'b/bv*+ba/ba*' })
 
 const RES_HEIGHT = { '240p': 240, '360p': 360, '480p': 480, '720p': 720, '1080p': 1080 }
 
@@ -177,6 +180,7 @@ const resolveTarget = (m, token) => {
 
 const friendlyYtError = (err) => {
   const msg = String(err?.stderr || err?.message || err)
+  if (/Requested format is not available|Only images are available/i.test(msg)) return 'YouTube refused to give this server a stream (all fallbacks failed).'
   if (/Private video|unavailable|removed/i.test(msg)) return 'This video is unavailable.'
   if (/Sign in to confirm|not a bot/i.test(msg)) return 'YouTube is asking this server to verify it is not a bot.'
   return msg.split('\n').pop().slice(0, 200) || 'Unknown error.'
