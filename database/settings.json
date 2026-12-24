@@ -1,0 +1,32 @@
+{
+  "global": {
+    "welcome": true,
+    "goodbye": true,
+    "antiLink": true,
+    "antiSpam": true,
+    "antiCall": true,
+    "antiFlood": false,
+    "antiBot": false,
+    "antiBadword": false,
+    "antiTag": false,
+    "antiSticker": false,
+    "antiMedia": false,
+    "antiVoice": false,
+    "antiDelete": false,
+    "antiDemote": false,
+    "antiPromote": false,
+    "antiGroupEdit": false,
+    "antiSpamCall": false,
+    "monitor": false,
+    "warnLimit": 2
+  },
+  "groups": {
+    "120363412723267400@g.us": {
+      "welcome": true,
+      "antiLink": true,
+      "antiSpam": true,
+      "antiCall": true,
+      "antiDelete": true
+    }
+  }
+}

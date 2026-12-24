@@ -1,0 +1,13 @@
+cat << 'EOF' > .gitignore
+node_modules/
+.env
+*.log
+auth_info*/
+session*/
+sessions*/
+creds.json
+*.db
+*.sqlite*
+.DS_Store
+EOF
+

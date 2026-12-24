@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updatedAt": 1796344041356,
+  "scopes": {
+    "user:212715388743": {
+      "activeBoardId": "4f19c631",
+      "boards": [
+        {
+          "boardId": "4f19c631",
+          "scopeId": "212715388743",
+          "scopeType": "personal",
+          "title": "saziki",
+          "createdBy": "212715388743",
+          "createdAt": 1796343974002,
+          "updatedAt": 1796344040755,
+          "tasks": [
+            {
+              "id": 1,
+              "title": "hello",
+              "status": "todo",
+              "createdAt": 1796344040755
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

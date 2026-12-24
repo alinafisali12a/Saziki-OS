@@ -1,0 +1,1683 @@
+{
+  "warnings": {
+    "120363412723267400@g.us": {
+      "49766440386748": 5
+    }
+  },
+  "mutes": {
+    "120363412723267400@g.us": {}
+  },
+  "locks": {},
+  "schedules": {
+    "120363412723267400@g.us": {
+      "time": "08:00",
+      "mode": "unlock",
+      "created": 1794085496751
+    }
+  },
+  "monitors": {},
+  "logs": {
+    "120363412723267400@g.us": [
+      {
+        "time": 1798099213981,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1798012805488,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797926422332,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797856249957,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "49766440386748"
+      },
+      {
+        "time": 1797856241341,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "49766440386748"
+      },
+      {
+        "time": 1797855672207,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "49766440386748"
+      },
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1797840011366,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797840011146,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797753627458,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797753627259,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797667208800,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797667208551,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797580804625,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797580804357,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797494422763,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797494422566,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797408008772,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797408008562,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797321626736,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797321626421,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797235215118,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797235214903,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797148811485,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797148811240,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1797062401658,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1797062401428,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796976007343,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796976007108,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796906826178,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796889618035,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796889617842,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796831685814,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1796803217842,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796803217627,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796716805392,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796716805156,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796630424302,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796630424083,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796544028276,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796544028057,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796457621176,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796457620927,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796371206765,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796371206546,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796284820935,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796284820640,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796198413278,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796198413026,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796112011145,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1796025611956,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1796025611759,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795939225347,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795852822313,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795852822073,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795766417784,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795766417594,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795680029199,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795680029008,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Gʀᴏᴜᴘ TᴇsᴛᴏR ✪, Deskripsi diubah, Announce: off, Edit info: admin"
+      },
+      {
+        "time": 1795593603352,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795593602539,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795593602325,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795591781309,
+        "action": "DELETE",
+        "user": "186939307217128"
+      },
+      {
+        "time": 1795591780835,
+        "action": "DELETE",
+        "user": "155062009655390"
+      },
+      {
+        "time": 1795591780663,
+        "action": "DELETE",
+        "user": "120363412723267400"
+      },
+      {
+        "time": 1795508588590,
+        "action": "ADD",
+        "user": "212760664363"
+      },
+      {
+        "time": 1795508571515,
+        "action": "ADD",
+        "user": "212760664363"
+      },
+      {
+        "time": 1795508540224,
+        "action": "ADD",
+        "user": "212760664363"
+      },
+      {
+        "time": 1795508493952,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "155062009655390"
+      },
+      {
+        "time": 1795507437167,
+        "action": "ADD",
+        "user": "212760664363"
+      },
+      {
+        "time": 1795507218294,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "155062009655390"
+      },
+      {
+        "time": 1795507202109,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      },
+      {
+        "time": 1795507201885,
+        "action": "UNLOCK"
+      },
+      {
+        "time": 1795503627083,
+        "action": "GROUP EDIT",
+        "detail": "Announce: off"
+      }
+    ],
+    "120363429120496771@g.us": [
+      {
+        "time": 1797867982889,
+        "action": "MEMBER REMOVED",
+        "user": "157784901427430",
+        "detail": "157784901427430"
+      },
+      {
+        "time": 1797857814628,
+        "action": "MEMBER REMOVED",
+        "user": "130017837195352",
+        "detail": "130017837195352"
+      },
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: INWI 🍇📢, Announce: on, Edit info: admin"
+      },
+      {
+        "time": 1797851971170,
+        "action": "MEMBER REMOVED",
+        "user": "100421184032802",
+        "detail": "100421184032802"
+      },
+      {
+        "time": 1797848337690,
+        "action": "MEMBER REMOVED",
+        "user": "235721411567687",
+        "detail": "235721411567687"
+      },
+      {
+        "time": 1797832113138,
+        "action": "MEMBER REMOVED",
+        "user": "160237109686429",
+        "detail": "160237109686429"
+      },
+      {
+        "time": 1797805858314,
+        "action": "MEMBER REMOVED",
+        "user": "102242468270226",
+        "detail": "102242468270226"
+      },
+      {
+        "time": 1797801522070,
+        "action": "MEMBER REMOVED",
+        "user": "4196686385344",
+        "detail": "4196686385344"
+      },
+      {
+        "time": 1797794437775,
+        "action": "MEMBER REMOVED",
+        "user": "73087894728741",
+        "detail": "73087894728741"
+      },
+      {
+        "time": 1797794346760,
+        "action": "MEMBER REMOVED",
+        "user": "193892859265270",
+        "detail": "193892859265270"
+      },
+      {
+        "time": 1797793543209,
+        "action": "MEMBER REMOVED",
+        "user": "137091447038000",
+        "detail": "137091447038000"
+      },
+      {
+        "time": 1797793388749,
+        "action": "MEMBER REMOVED",
+        "user": "61109532885062",
+        "detail": "61109532885062"
+      },
+      {
+        "time": 1797793238311,
+        "action": "MEMBER REMOVED",
+        "user": "46085217251367",
+        "detail": "46085217251367"
+      },
+      {
+        "time": 1797791855597,
+        "action": "MEMBER REMOVED",
+        "user": "36730862342308",
+        "detail": "36730862342308"
+      },
+      {
+        "time": 1797789699046,
+        "action": "MEMBER REMOVED",
+        "user": "224249537106165",
+        "detail": "224249537106165"
+      },
+      {
+        "time": 1797787970143,
+        "action": "MEMBER REMOVED",
+        "user": "30966764552336",
+        "detail": "30966764552336"
+      },
+      {
+        "time": 1797784495131,
+        "action": "MEMBER REMOVED",
+        "user": "156766692208782",
+        "detail": "156766692208782"
+      },
+      {
+        "time": 1797782049347,
+        "action": "MEMBER REMOVED",
+        "user": "138285263380497",
+        "detail": "138285263380497"
+      },
+      {
+        "time": 1797779599473,
+        "action": "MEMBER REMOVED",
+        "user": "40003543560307",
+        "detail": "40003543560307"
+      },
+      {
+        "time": 1797777431845,
+        "action": "MEMBER REMOVED",
+        "user": "181123753758872",
+        "detail": "181123753758872"
+      },
+      {
+        "time": 1797776162303,
+        "action": "MEMBER REMOVED",
+        "user": "99518871781544",
+        "detail": "99518871781544"
+      },
+      {
+        "time": 1797731352794,
+        "action": "MEMBER REMOVED",
+        "user": "187201249923094",
+        "detail": "187201249923094"
+      },
+      {
+        "time": 1797724378026,
+        "action": "MEMBER REMOVED",
+        "user": "160357653971002",
+        "detail": "160357653971002"
+      },
+      {
+        "time": 1797721012099,
+        "action": "MEMBER REMOVED",
+        "user": "274530769612882",
+        "detail": "274530769612882"
+      },
+      {
+        "time": 1797718225356,
+        "action": "MEMBER REMOVED",
+        "user": "132405906165864",
+        "detail": "132405906165864"
+      },
+      {
+        "time": 1797708111238,
+        "action": "MEMBER REMOVED",
+        "user": "40442183860405",
+        "detail": "40442183860405"
+      },
+      {
+        "time": 1797707083874,
+        "action": "MEMBER REMOVED",
+        "user": "46248878956795",
+        "detail": "46248878956795"
+      },
+      {
+        "time": 1797686239262,
+        "action": "MEMBER REMOVED",
+        "user": "203667969933327",
+        "detail": "203667969933327"
+      },
+      {
+        "time": 1797634991224,
+        "action": "MEMBER REMOVED",
+        "user": "40433476473075",
+        "detail": "40433476473075"
+      },
+      {
+        "time": 1797621306276,
+        "action": "MEMBER REMOVED",
+        "user": "112606308208790",
+        "detail": "112606308208790"
+      },
+      {
+        "time": 1797608105120,
+        "action": "MEMBER REMOVED",
+        "user": "270205670404300",
+        "detail": "270205670404300"
+      },
+      {
+        "time": 1797604579476,
+        "action": "MEMBER REMOVED",
+        "user": "10458446704837",
+        "detail": "10458446704837"
+      },
+      {
+        "time": 1797539485699,
+        "action": "MEMBER REMOVED",
+        "user": "207494936829984",
+        "detail": "207494936829984"
+      },
+      {
+        "time": 1797537155384,
+        "action": "MEMBER REMOVED",
+        "user": "241450864386194",
+        "detail": "241450864386194"
+      },
+      {
+        "time": 1797532640679,
+        "action": "MEMBER REMOVED",
+        "user": "171128811167862",
+        "detail": "171128811167862"
+      },
+      {
+        "time": 1797528185430,
+        "action": "MEMBER REMOVED",
+        "user": "258523426496738",
+        "detail": "258523426496738"
+      },
+      {
+        "time": 1797527737746,
+        "action": "MEMBER REMOVED",
+        "user": "257767411552354",
+        "detail": "257767411552354"
+      },
+      {
+        "time": 1797512833537,
+        "action": "MEMBER REMOVED",
+        "user": "240613228331114",
+        "detail": "240613228331114"
+      },
+      {
+        "time": 1797509466643,
+        "action": "MEMBER REMOVED",
+        "user": "220173445365853",
+        "detail": "220173445365853"
+      },
+      {
+        "time": 1797492743100,
+        "action": "MEMBER REMOVED",
+        "user": "194403792601334",
+        "detail": "194403792601334"
+      },
+      {
+        "time": 1797470240860,
+        "action": "MEMBER REMOVED",
+        "user": "278232746180782",
+        "detail": "278232746180782"
+      },
+      {
+        "time": 1797456461268,
+        "action": "MEMBER REMOVED",
+        "user": "29279362523371",
+        "detail": "29279362523371"
+      },
+      {
+        "time": 1797454197944,
+        "action": "MEMBER REMOVED",
+        "user": "177206827417670",
+        "detail": "177206827417670"
+      },
+      {
+        "time": 1797449815980,
+        "action": "MEMBER REMOVED",
+        "user": "142254165459033",
+        "detail": "142254165459033"
+      },
+      {
+        "time": 1797444965379,
+        "action": "MEMBER REMOVED",
+        "user": "56969117343814",
+        "detail": "56969117343814"
+      },
+      {
+        "time": 1797428637829,
+        "action": "MEMBER REMOVED",
+        "user": "179049032888400",
+        "detail": "179049032888400"
+      },
+      {
+        "time": 1797425977112,
+        "action": "MEMBER REMOVED",
+        "user": "200794703933619",
+        "detail": "200794703933619"
+      },
+      {
+        "time": 1797415221306,
+        "action": "MEMBER REMOVED",
+        "user": "17794804506647",
+        "detail": "17794804506647"
+      },
+      {
+        "time": 1797390349738,
+        "action": "MEMBER REMOVED",
+        "user": "215831334141968",
+        "detail": "215831334141968"
+      },
+      {
+        "time": 1797367942066,
+        "action": "MEMBER REMOVED",
+        "user": "123570604736517",
+        "detail": "123570604736517"
+      },
+      {
+        "time": 1797365571569,
+        "action": "MEMBER REMOVED",
+        "user": "181449802182670",
+        "detail": "181449802182670"
+      },
+      {
+        "time": 1797363327759,
+        "action": "MEMBER REMOVED",
+        "user": "264497524670516",
+        "detail": "264497524670516"
+      },
+      {
+        "time": 1797362095315,
+        "action": "MEMBER REMOVED",
+        "user": "36920293863645",
+        "detail": "36920293863645"
+      },
+      {
+        "time": 1797360439184,
+        "action": "MEMBER REMOVED",
+        "user": "53013519548595",
+        "detail": "53013519548595"
+      },
+      {
+        "time": 1797359454343,
+        "action": "MEMBER REMOVED",
+        "user": "172070013001906",
+        "detail": "172070013001906"
+      },
+      {
+        "time": 1797357239973,
+        "action": "MEMBER REMOVED",
+        "user": "150736809775261",
+        "detail": "150736809775261"
+      },
+      {
+        "time": 1797356013523,
+        "action": "MEMBER REMOVED",
+        "user": "225568058556658",
+        "detail": "225568058556658"
+      },
+      {
+        "time": 1797349395801,
+        "action": "MEMBER REMOVED",
+        "user": "223145260773537",
+        "detail": "223145260773537"
+      },
+      {
+        "time": 1797346709645,
+        "action": "MEMBER REMOVED",
+        "user": "79272731500553",
+        "detail": "79272731500553"
+      },
+      {
+        "time": 1797332257787,
+        "action": "MEMBER REMOVED",
+        "user": "256878353317969",
+        "detail": "256878353317969"
+      },
+      {
+        "time": 1797323316918,
+        "action": "MEMBER REMOVED",
+        "user": "122226682650752",
+        "detail": "122226682650752"
+      },
+      {
+        "time": 1797270299458,
+        "action": "MEMBER REMOVED",
+        "user": "190954849988761",
+        "detail": "190954849988761"
+      },
+      {
+        "time": 1797253317460,
+        "action": "MEMBER REMOVED",
+        "user": "146175487422534",
+        "detail": "146175487422534"
+      },
+      {
+        "time": 1797240117735,
+        "action": "MEMBER REMOVED",
+        "user": "197671742623931",
+        "detail": "197671742623931"
+      },
+      {
+        "time": 1797180216931,
+        "action": "MEMBER REMOVED",
+        "user": "33282490159302",
+        "detail": "33282490159302"
+      },
+      {
+        "time": 1797175707939,
+        "action": "MEMBER REMOVED",
+        "user": "132405906165864",
+        "detail": "132405906165864"
+      },
+      {
+        "time": 1797156257677,
+        "action": "MEMBER REMOVED",
+        "user": "110544421970151",
+        "detail": "110544421970151"
+      },
+      {
+        "time": 1797125071052,
+        "action": "MEMBER REMOVED",
+        "user": "128243663417345",
+        "detail": "128243663417345"
+      },
+      {
+        "time": 1797124803992,
+        "action": "MEMBER REMOVED",
+        "user": "55903294361747",
+        "detail": "55903294361747"
+      },
+      {
+        "time": 1797119165409,
+        "action": "MEMBER REMOVED",
+        "user": "262319472951356",
+        "detail": "262319472951356"
+      },
+      {
+        "time": 1797113335326,
+        "action": "MEMBER REMOVED",
+        "user": "125018478526534",
+        "detail": "125018478526534"
+      },
+      {
+        "time": 1797099966560,
+        "action": "MEMBER REMOVED",
+        "user": "5837665898573",
+        "detail": "5837665898573"
+      },
+      {
+        "time": 1797098772064,
+        "action": "MEMBER REMOVED",
+        "user": "257544157179969",
+        "detail": "257544157179969"
+      },
+      {
+        "time": 1797092607721,
+        "action": "MEMBER REMOVED",
+        "user": "278361175810289",
+        "detail": "278361175810289"
+      },
+      {
+        "time": 1797090288222,
+        "action": "MEMBER REMOVED",
+        "user": "42031304958059",
+        "detail": "42031304958059"
+      },
+      {
+        "time": 1797088273398,
+        "action": "MEMBER REMOVED",
+        "user": "74518303400116",
+        "detail": "74518303400116"
+      },
+      {
+        "time": 1797080059749,
+        "action": "MEMBER REMOVED",
+        "user": "36735509651602",
+        "detail": "36735509651602"
+      },
+      {
+        "time": 1797073557010,
+        "action": "MEMBER REMOVED",
+        "user": "234003374313475",
+        "detail": "234003374313475"
+      },
+      {
+        "time": 1797038016438,
+        "action": "MEMBER REMOVED",
+        "user": "103903882440707",
+        "detail": "103903882440707"
+      },
+      {
+        "time": 1797033215263,
+        "action": "MEMBER REMOVED",
+        "user": "1177341157627",
+        "detail": "1177341157627"
+      }
+    ],
+    "120363430554375793@g.us": [
+      {
+        "time": 1797867982496,
+        "action": "MEMBER REMOVED",
+        "user": "157784901427430",
+        "detail": "157784901427430"
+      },
+      {
+        "time": 1797857814374,
+        "action": "MEMBER REMOVED",
+        "user": "130017837195352",
+        "detail": "130017837195352"
+      },
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1797854814631,
+        "action": "MEMBER REMOVED",
+        "user": "70583945568393",
+        "detail": "70583945568393"
+      },
+      {
+        "time": 1797851970904,
+        "action": "MEMBER REMOVED",
+        "user": "100421184032802",
+        "detail": "100421184032802"
+      },
+      {
+        "time": 1797848338282,
+        "action": "MEMBER REMOVED",
+        "user": "235721411567687",
+        "detail": "235721411567687"
+      },
+      {
+        "time": 1797844296086,
+        "action": "MEMBER REMOVED",
+        "user": "241450864386194",
+        "detail": "241450864386194"
+      },
+      {
+        "time": 1797832112838,
+        "action": "MEMBER REMOVED",
+        "user": "160237109686429",
+        "detail": "160237109686429"
+      },
+      {
+        "time": 1797810115488,
+        "action": "MEMBER REMOVED",
+        "user": "47408100733174",
+        "detail": "47408100733174"
+      },
+      {
+        "time": 1797805857901,
+        "action": "MEMBER REMOVED",
+        "user": "102242468270226",
+        "detail": "102242468270226"
+      },
+      {
+        "time": 1797801983813,
+        "action": "MEMBER REMOVED",
+        "user": "1739528917237",
+        "detail": "1739528917237"
+      },
+      {
+        "time": 1797801522833,
+        "action": "MEMBER REMOVED",
+        "user": "4196686385344",
+        "detail": "4196686385344"
+      },
+      {
+        "time": 1797796711339,
+        "action": "MEMBER REMOVED",
+        "user": "28287392841793",
+        "detail": "28287392841793"
+      },
+      {
+        "time": 1797794439128,
+        "action": "MEMBER REMOVED",
+        "user": "73087894728741",
+        "detail": "73087894728741"
+      },
+      {
+        "time": 1797794347945,
+        "action": "MEMBER REMOVED",
+        "user": "193892859265270",
+        "detail": "193892859265270"
+      },
+      {
+        "time": 1797793544063,
+        "action": "MEMBER REMOVED",
+        "user": "137091447038000",
+        "detail": "137091447038000"
+      },
+      {
+        "time": 1797793388476,
+        "action": "MEMBER REMOVED",
+        "user": "61109532885062",
+        "detail": "61109532885062"
+      },
+      {
+        "time": 1797793239658,
+        "action": "MEMBER REMOVED",
+        "user": "46085217251367",
+        "detail": "46085217251367"
+      },
+      {
+        "time": 1797792281320,
+        "action": "MEMBER REMOVED",
+        "user": "243710067495147",
+        "detail": "243710067495147"
+      },
+      {
+        "time": 1797791892310,
+        "action": "MEMBER REMOVED",
+        "user": "25847968866323",
+        "detail": "25847968866323"
+      },
+      {
+        "time": 1797791856550,
+        "action": "MEMBER REMOVED",
+        "user": "36730862342308",
+        "detail": "36730862342308"
+      },
+      {
+        "time": 1797791852278,
+        "action": "MEMBER REMOVED",
+        "user": "161929108684848",
+        "detail": "161929108684848"
+      },
+      {
+        "time": 1797790022339,
+        "action": "MEMBER REMOVED",
+        "user": "143645785198636",
+        "detail": "143645785198636"
+      },
+      {
+        "time": 1797789698655,
+        "action": "MEMBER REMOVED",
+        "user": "224249537106165",
+        "detail": "224249537106165"
+      },
+      {
+        "time": 1797788897788,
+        "action": "MEMBER REMOVED",
+        "user": "217875201679470",
+        "detail": "217875201679470"
+      },
+      {
+        "time": 1797787971012,
+        "action": "MEMBER REMOVED",
+        "user": "30966764552336",
+        "detail": "30966764552336"
+      },
+      {
+        "time": 1797786296163,
+        "action": "MEMBER REMOVED",
+        "user": "245221711417533",
+        "detail": "245221711417533"
+      },
+      {
+        "time": 1797784496590,
+        "action": "MEMBER REMOVED",
+        "user": "156766692208782",
+        "detail": "156766692208782"
+      },
+      {
+        "time": 1797782462758,
+        "action": "MEMBER REMOVED",
+        "user": "15548066873351",
+        "detail": "15548066873351"
+      },
+      {
+        "time": 1797782048648,
+        "action": "MEMBER REMOVED",
+        "user": "138285263380497",
+        "detail": "138285263380497"
+      },
+      {
+        "time": 1797779600619,
+        "action": "MEMBER REMOVED",
+        "user": "40003543560307",
+        "detail": "40003543560307"
+      },
+      {
+        "time": 1797778592469,
+        "action": "MEMBER REMOVED",
+        "user": "272022122807486",
+        "detail": "272022122807486"
+      },
+      {
+        "time": 1797778439952,
+        "action": "MEMBER REMOVED",
+        "user": "9329407217865",
+        "detail": "9329407217865"
+      },
+      {
+        "time": 1797778054240,
+        "action": "MEMBER REMOVED",
+        "user": "38170129371337",
+        "detail": "38170129371337"
+      },
+      {
+        "time": 1797777431129,
+        "action": "MEMBER REMOVED",
+        "user": "181123753758872",
+        "detail": "181123753758872"
+      },
+      {
+        "time": 1797776212627,
+        "action": "MEMBER REMOVED",
+        "user": "99518871781544",
+        "detail": "99518871781544"
+      },
+      {
+        "time": 1797775891472,
+        "action": "MEMBER REMOVED",
+        "user": "187505437581427",
+        "detail": "187505437581427"
+      },
+      {
+        "time": 1797775888124,
+        "action": "MEMBER REMOVED",
+        "user": "223072716112042",
+        "detail": "223072716112042"
+      },
+      {
+        "time": 1797751577593,
+        "action": "MEMBER REMOVED",
+        "user": "5588490703052",
+        "detail": "5588490703052"
+      },
+      {
+        "time": 1797731372473,
+        "action": "MEMBER REMOVED",
+        "user": "187201249923094",
+        "detail": "187201249923094"
+      },
+      {
+        "time": 1797726859194,
+        "action": "MEMBER REMOVED",
+        "user": "2263951126610",
+        "detail": "2263951126610"
+      },
+      {
+        "time": 1797724377610,
+        "action": "MEMBER REMOVED",
+        "user": "160357653971002",
+        "detail": "160357653971002"
+      },
+      {
+        "time": 1797720524725,
+        "action": "MEMBER REMOVED",
+        "user": "90637298864329",
+        "detail": "90637298864329"
+      },
+      {
+        "time": 1797718224653,
+        "action": "MEMBER REMOVED",
+        "user": "132405906165864",
+        "detail": "132405906165864"
+      },
+      {
+        "time": 1797710895381,
+        "action": "MEMBER REMOVED",
+        "user": "278327101288562",
+        "detail": "278327101288562"
+      },
+      {
+        "time": 1797708168626,
+        "action": "MEMBER REMOVED",
+        "user": "40442183860405",
+        "detail": "40442183860405"
+      },
+      {
+        "time": 1797707083243,
+        "action": "MEMBER REMOVED",
+        "user": "46248878956795",
+        "detail": "46248878956795"
+      },
+      {
+        "time": 1797686240473,
+        "action": "MEMBER REMOVED",
+        "user": "203667969933327",
+        "detail": "203667969933327"
+      },
+      {
+        "time": 1797658886235,
+        "action": "MEMBER REMOVED",
+        "user": "246278306938980",
+        "detail": "246278306938980"
+      },
+      {
+        "time": 1797634990795,
+        "action": "MEMBER REMOVED",
+        "user": "40433476473075",
+        "detail": "40433476473075"
+      },
+      {
+        "time": 1797621305727,
+        "action": "MEMBER REMOVED",
+        "user": "112606308208790",
+        "detail": "112606308208790"
+      },
+      {
+        "time": 1797608104805,
+        "action": "MEMBER REMOVED",
+        "user": "270205670404300",
+        "detail": "270205670404300"
+      },
+      {
+        "time": 1797604580563,
+        "action": "MEMBER REMOVED",
+        "user": "10458446704837",
+        "detail": "10458446704837"
+      },
+      {
+        "time": 1797592018851,
+        "action": "MEMBER REMOVED",
+        "user": "205119870238730",
+        "detail": "205119870238730"
+      },
+      {
+        "time": 1797557269225,
+        "action": "MEMBER REMOVED",
+        "user": "145750168178692",
+        "detail": "145750168178692"
+      },
+      {
+        "time": 1797553327201,
+        "action": "MEMBER REMOVED",
+        "user": "275196472774707",
+        "detail": "275196472774707"
+      },
+      {
+        "time": 1797548859673,
+        "action": "MEMBER REMOVED",
+        "user": "9384553934985",
+        "detail": "9384553934985"
+      },
+      {
+        "time": 1797547376967,
+        "action": "MEMBER REMOVED",
+        "user": "34003709108478",
+        "detail": "34003709108478"
+      },
+      {
+        "time": 1797539487412,
+        "action": "MEMBER REMOVED",
+        "user": "207494936829984",
+        "detail": "207494936829984"
+      },
+      {
+        "time": 1797538910484,
+        "action": "MEMBER REMOVED",
+        "user": "92583103611127",
+        "detail": "92583103611127"
+      },
+      {
+        "time": 1797537377562,
+        "action": "MEMBER REMOVED",
+        "user": "8186945912871",
+        "detail": "8186945912871"
+      },
+      {
+        "time": 1797537156513,
+        "action": "MEMBER REMOVED",
+        "user": "241450864386194",
+        "detail": "241450864386194"
+      },
+      {
+        "time": 1797532641735,
+        "action": "MEMBER REMOVED",
+        "user": "171128811167862",
+        "detail": "171128811167862"
+      },
+      {
+        "time": 1797528185156,
+        "action": "MEMBER REMOVED",
+        "user": "258523426496738",
+        "detail": "258523426496738"
+      },
+      {
+        "time": 1797527747245,
+        "action": "MEMBER REMOVED",
+        "user": "257767411552354",
+        "detail": "257767411552354"
+      },
+      {
+        "time": 1797512833178,
+        "action": "MEMBER REMOVED",
+        "user": "240613228331114",
+        "detail": "240613228331114"
+      },
+      {
+        "time": 1797509467764,
+        "action": "MEMBER REMOVED",
+        "user": "220173445365853",
+        "detail": "220173445365853"
+      },
+      {
+        "time": 1797506019742,
+        "action": "MEMBER REMOVED",
+        "user": "15918004465912",
+        "detail": "15918004465912"
+      },
+      {
+        "time": 1797498590681,
+        "action": "MEMBER REMOVED",
+        "user": "273847416799232",
+        "detail": "273847416799232"
+      },
+      {
+        "time": 1797492744468,
+        "action": "MEMBER REMOVED",
+        "user": "194403792601334",
+        "detail": "194403792601334"
+      },
+      {
+        "time": 1797470241975,
+        "action": "MEMBER REMOVED",
+        "user": "278232746180782",
+        "detail": "278232746180782"
+      },
+      {
+        "time": 1797469111161,
+        "action": "MEMBER REMOVED",
+        "user": "276205622325360",
+        "detail": "276205622325360"
+      },
+      {
+        "time": 1797457020744,
+        "action": "MEMBER REMOVED",
+        "user": "60520988201086",
+        "detail": "60520988201086"
+      },
+      {
+        "time": 1797456461938,
+        "action": "MEMBER REMOVED",
+        "user": "29279362523371",
+        "detail": "29279362523371"
+      },
+      {
+        "time": 1797454610476,
+        "action": "MEMBER REMOVED",
+        "user": "90989435822334",
+        "detail": "90989435822334"
+      },
+      {
+        "time": 1797454197668,
+        "action": "MEMBER REMOVED",
+        "user": "177206827417670",
+        "detail": "177206827417670"
+      },
+      {
+        "time": 1797449816974,
+        "action": "MEMBER REMOVED",
+        "user": "142254165459033",
+        "detail": "142254165459033"
+      },
+      {
+        "time": 1797447349045,
+        "action": "MEMBER REMOVED",
+        "user": "260696562483285",
+        "detail": "260696562483285"
+      },
+      {
+        "time": 1797446202014,
+        "action": "MEMBER REMOVED",
+        "user": "261722757713944",
+        "detail": "261722757713944"
+      },
+      {
+        "time": 1797444965031,
+        "action": "MEMBER REMOVED",
+        "user": "56969117343814",
+        "detail": "56969117343814"
+      }
+    ],
+    "120363409664287321@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826178,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796831685814,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795294806378,
+        "action": "MEMBER REMOVED",
+        "user": "27802145419466",
+        "detail": "27802145419466"
+      }
+    ],
+    "120363428847346450@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796907145346,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826174,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796831685813,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 🍇INWI 🍇, Deskripsi diubah, Announce: off, Edit info: semua"
+      }
+    ],
+    "120363433998779500@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1797772561826,
+        "action": "MEMBER PROMOTED",
+        "user": "186939307217128",
+        "detail": "261125656551615"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826175,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796831685813,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: off, Edit info: semua"
+      }
+    ],
+    "120363432682323440@g.us": [
+      {
+        "time": 1797855669550,
+        "action": "MEMBER REMOVED",
+        "user": "155062009655390",
+        "detail": "49766440386748"
+      },
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1797772561934,
+        "action": "MEMBER PROMOTED",
+        "user": "186939307217128",
+        "detail": "261125656551615"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796906826175,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796831685813,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: 𝐒𝐨𝐮𝐡𝐢𝐦𝐚'𝐬 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠 𝐆𝐚𝐧𝐠 💻🔥, Announce: on, Edit info: semua"
+      }
+    ],
+    "120363430763892185@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826175,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796831685813,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      }
+    ],
+    "120363430490010123@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826176,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796831685814,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796830004697,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829974001,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796829013454,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1795623614062,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      }
+    ],
+    "120363429200113844@g.us": [
+      {
+        "time": 1797855667489,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796907145347,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906826176,
+        "action": "GROUP EDIT",
+        "detail": "Nama: Test, Announce: off, Edit info: semua"
+      },
+      {
+        "time": 1796906314904,
+        "action": "GROUP EDIT",
+        "detail":

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "codes": {
+    "KX7Q-Z3ZQ": {
+      "code": "KX7Q-Z3ZQ",
+      "reward": {
+        "limit": 10
+      },
+      "maxUses": 1,
+      "usedBy": {
+        "212760664363": 1797598797895
+      },
+      "expiresAt": null,
+      "note": "",
+      "active": true,
+      "createdAt": 1797598724345,
+      "createdBy": "𝐒𝐨𝐮𝐡𝐢𝐦𝐚 🧝🏻"
+    },
+    "SAZIKI2027": {
+      "code": "SAZIKI2027",
+      "reward": {
+        "limit": 1
+      },
+      "maxUses": 1,
+      "usedBy": {
+        "212760664363": 1797598890465
+      },
+      "expiresAt": null,
+      "note": "",
+      "active": true,
+      "createdAt": 1797598870232,
+      "createdBy": "𝐒𝐨𝐮𝐡𝐢𝐦𝐚 🧝🏻"
+    }
+  },
+  "missions": {},
+  "submissions": {},
+  "seq": {
+    "mission": 0,
+    "submission": 0
+  }
+}

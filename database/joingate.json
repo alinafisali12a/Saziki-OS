@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "scope": "all",
+  "mode": "strict",
+  "groups": [
+    {
+      "jid": "120363413964585573@g.us",
+      "code": "IqNJJplNa2LL28MFnvvAz6",
+      "name": "General",
+      "addedAt": 1797772726203
+    }
+  ],
+  "stats": {
+    "blocked": 4,
+    "passed": 105
+  }
+}

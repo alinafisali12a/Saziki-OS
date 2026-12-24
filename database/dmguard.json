@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "max": 3,
+  "gapSec": 45,
+  "decayDays": 30,
+  "allow": [],
+  "links": [],
+  "users": {
+    "212760664363": {
+      "ids": [
+        "212760664363",
+        "155062009655390"
+      ],
+      "name": "Saziki",
+      "strikes": 3,
+      "lastStrikeAt": 1797855666738,
+      "lastSeenAt": 1797855666738,
+      "banned": true,
+      "bannedAt": 1797855666875,
+      "removed": 3,
+      "jid": "155062009655390@lid"
+    }
+  },
+  "stats": {
+    "warned": 2,
+    "banned": 1,
+    "kicked": 5
+  }
+}

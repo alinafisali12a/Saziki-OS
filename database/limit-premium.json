@@ -1,0 +1,5148 @@
+{
+  "version": 1,
+  "lastGlobalReset": "2026-11-29",
+  "lidToPn": {
+    "186939307217128": "212715388743",
+    "108766540361944": "212754708337",
+    "155062009655390": "212760664363",
+    "49766440386748": "212612647986",
+    "261125656551615": "212719558797",
+    "19116933034084": "212629931222",
+    "28721117401202": "212771877315",
+    "59756618248280": "212726269947",
+    "220933805613126": "212631967422",
+    "133483976511559": "212708422487",
+    "53988678492160": "212709020559",
+    "31628172738808": "212608986654",
+    "100743424000145": "212689143132",
+    "202590067400831": "212727279824",
+    "79088215674940": "212698499705",
+    "79126870380733": "212646762150",
+    "279049041608947": "212714949011",
+    "4446079721570": "212638154780",
+    "59021943898194": "212633723750",
+    "214473906348059": "212628756118",
+    "213988860231853": "212689022291",
+    "146171410575486": "212716661307",
+    "266060909527053": "212640575205",
+    "121186864386088": "212680878269",
+    "252539983409196": "212697510853",
+    "116308268077189": "212709104094",
+    "128836788297739": "212656592466",
+    "260052350951451": "212706926870",
+    "52991843405848": "212613204281",
+    "66911496839250": "212721244714",
+    "210174325342370": "212602626001",
+    "56410318618717": "212607304763",
+    "56750107537508": "212713922902",
+    "15359541248032": "212630929754",
+    "251277179138090": "212762041339",
+    "107623810646262": "212698145199",
+    "86256516120640": "212762833987",
+    "60481796616332": "212698916952",
+    "65988515082249": "212771317519",
+    "274530769612882": "212725877260",
+    "62436661018668": "212778922295",
+    "217665385816273": "212728308832",
+    "143632850010307": "212695125531",
+    "224245141487647": "212726616791",
+    "250766749135062": "212716407144",
+    "209122511319281": "212750772904",
+    "195241311228159": "212700510152",
+    "182266265350366": "212689648324",
+    "203388948111366": "212717592325",
+    "121161664995408": "212610981983",
+    "10892842393756": "212608726697",
+    "101916101112042": "212647921895",
+    "62204716052665": "212726738342",
+    "20427434926305": "212722673926",
+    "257939243802680": "212701631405",
+    "237164570906665": "212603109548",
+    "116566167420946": "212720318201",
+    "68634231705758": "212691748090",
+    "219920159777006": "212640571512",
+    "143633084891383": "212754911859",
+    "194820253462532": "212698939047",
+    "1177341157627": "212690948035",
+    "103903882440707": "212708170293",
+    "112567502512253": "212603075318",
+    "36735509651602": "212707190594",
+    "212769056018591": "212716977840",
+    "238916649119798": "212711361406",
+    "101435064721606": "212725469561",
+    "42031304958059": "212710845876",
+    "278361175810289": "212675489987",
+    "257544157179969": "212690432314",
+    "5837665898573": "212726610001",
+    "125018478526534": "212703510932",
+    "110544421970151": "212719730489",
+    "50561093259463": "212684837493",
+    "46957649244247": "212644794403",
+    "225568058556658": "212720180327",
+    "18095401918685": "212724213968",
+    "53013519548595": "212600078228",
+    "181449802182670": "212635825413",
+    "215831334141968": "212603617392",
+    "17794804506647": "212701969473",
+    "179049032888400": "212629159744",
+    "262341434319086": "212719036282",
+    "29279362523371": "212711783585",
+    "194403792601334": "212724834649",
+    "220173445365853": "212626752907",
+    "240613228331114": "212635847803",
+    "171128811167862": "212621180275",
+    "207494936829984": "212712146595",
+    "160133879447686": "212690488434",
+    "270205670404300": "212638964238",
+    "226822272860297": "212630763910",
+    "40433476473075": "212687141103",
+    "195177071304812": "212637729688",
+    "176343555776570": "212717804028",
+    "46248878956795": "212705327008",
+    "40442183860405": "212787810670",
+    "278327101288562": "212717296582",
+    "187201249923094": "212634180108",
+    "181123753758872": "212606103429",
+    "156766692208782": "212702634172",
+    "96989169602590": "212774718701",
+    "55487504642190": "212710590368",
+    "217875201679470": "212608291432",
+    "224249537106165": "212634514422",
+    "61109532885062": "212717365533",
+    "193892859265270": "212646984692",
+    "4196686385344": "212704779162",
+    "91578081255455": "212703661667",
+    "160237109686429": "212694159027",
+    "235721411567687": "212603822884",
+    "166907294539983": "212711808739"
+  },
+  "pnToLid": {
+    "212715388743": "186939307217128",
+    "212754708337": "108766540361944",
+    "212760664363": "155062009655390",
+    "212612647986": "49766440386748",
+    "212719558797": "261125656551615",
+    "212629931222": "19116933034084",
+    "212771877315": "28721117401202",
+    "212726269947": "59756618248280",
+    "212631967422": "220933805613126",
+    "212708422487": "133483976511559",
+    "212709020559": "53988678492160",
+    "212608986654": "31628172738808",
+    "212689143132": "100743424000145",
+    "212727279824": "202590067400831",
+    "212698499705": "79088215674940",
+    "212646762150": "79126870380733",
+    "212714949011": "279049041608947",
+    "212638154780": "4446079721570",
+    "212633723750": "59021943898194",
+    "212628756118": "214473906348059",
+    "212689022291": "213988860231853",
+    "212716661307": "146171410575486",
+    "212640575205": "266060909527053",
+    "212680878269": "121186864386088",
+    "212697510853": "252539983409196",
+    "212709104094": "116308268077189",
+    "212656592466": "128836788297739",
+    "212706926870": "260052350951451",
+    "212613204281": "52991843405848",
+    "212721244714": "66911496839250",
+    "212602626001": "210174325342370",
+    "212607304763": "56410318618717",
+    "212713922902": "56750107537508",
+    "212630929754": "15359541248032",
+    "212762041339": "251277179138090",
+    "212698145199": "107623810646262",
+    "212762833987": "86256516120640",
+    "212698916952": "60481796616332",
+    "212771317519": "65988515082249",
+    "212725877260": "274530769612882",
+    "212778922295": "62436661018668",
+    "212728308832": "217665385816273",
+    "212695125531": "143632850010307",
+    "212726616791": "224245141487647",
+    "212716407144": "250766749135062",
+    "212750772904": "209122511319281",
+    "212700510152": "195241311228159",
+    "212689648324": "182266265350366",
+    "212717592325": "203388948111366",
+    "212610981983": "121161664995408",
+    "212608726697": "10892842393756",
+    "212647921895": "101916101112042",
+    "212726738342": "62204716052665",
+    "212722673926": "20427434926305",
+    "212701631405": "257939243802680",
+    "212603109548": "237164570906665",
+    "212720318201": "116566167420946",
+    "212691748090": "68634231705758",
+    "212640571512": "219920159777006",
+    "212754911859": "143633084891383",
+    "212698939047": "194820253462532",
+    "212690948035": "1177341157627",
+    "212708170293": "103903882440707",
+    "212603075318": "112567502512253",
+    "212707190594": "36735509651602",
+    "212716977840": "212769056018591",
+    "212711361406": "238916649119798",
+    "212725469561": "101435064721606",
+    "212710845876": "42031304958059",
+    "212675489987": "278361175810289",
+    "212690432314": "257544157179969",
+    "212726610001": "5837665898573",
+    "212703510932": "125018478526534",
+    "212719730489": "110544421970151",
+    "212684837493": "50561093259463",
+    "212644794403": "46957649244247",
+    "212720180327": "225568058556658",
+    "212724213968": "18095401918685",
+    "212600078228": "53013519548595",
+    "212635825413": "181449802182670",
+    "212603617392": "215831334141968",
+    "212701969473": "17794804506647",
+    "212629159744": "179049032888400",
+    "212719036282": "262341434319086",
+    "212711783585": "29279362523371",
+    "212724834649": "194403792601334",
+    "212626752907": "220173445365853",
+    "212635847803": "240613228331114",
+    "212621180275": "171128811167862",
+    "212712146595": "207494936829984",
+    "212690488434": "160133879447686",
+    "212638964238": "270205670404300",
+    "212630763910": "226822272860297",
+    "212687141103": "40433476473075",
+    "212637729688": "195177071304812",
+    "212717804028": "176343555776570",
+    "212705327008": "46248878956795",
+    "212787810670": "40442183860405",
+    "212717296582": "278327101288562",
+    "212634180108": "187201249923094",
+    "212606103429": "181123753758872",
+    "212702634172": "156766692208782",
+    "212774718701": "96989169602590",
+    "212710590368": "55487504642190",
+    "212608291432": "217875201679470",
+    "212634514422": "224249537106165",
+    "212717365533": "61109532885062",
+    "212646984692": "193892859265270",
+    "212704779162": "4196686385344",
+    "212703661667": "91578081255455",
+    "212694159027": "160237109686429",
+    "212603822884": "235721411567687",
+    "212711808739": "166907294539983"
+  },
+  "users": {
+    "212715388743": {
+      "id": "212715388743",
+      "name": "𝐒𝐨𝐮𝐡𝐢𝐦𝐚 🧝🏻",
+      "limit": 45,
+      "totalUsed": 59,
+      "lastResetPeriod": "2026-12-23",
+      "createdAt": 1795991372798,
+      "updatedAt": 1798027344244,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212754708337": {
+      "id": "212754708337",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-29",
+      "createdAt": 1795994600978,
+      "updatedAt": 1795994600978,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:105180192366707": {
+      "id": "lid:105180192366707",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796017751515,
+      "updatedAt": 1796017751515,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212760664363": {
+      "id": "212760664363",
+      "name": "Saziki",
+      "limit": 60,
+      "totalUsed": 1,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1796022009990,
+      "updatedAt": 1797840011485,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212612647986": {
+      "id": "212612647986",
+      "name": "User",
+      "limit": 250,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1796025611984,
+      "updatedAt": 1797840011373,
+      "premium": {
+        "active": true,
+        "permanent": false,
+        "expiresAt": 2112135041389,
+        "grantedAt": 1796772343624,
+        "grantedBy": "𝐒𝐨𝐮𝐡𝐢𝐦𝐚 🧝🏻"
+      }
+    },
+    "212719558797": {
+      "id": "212719558797",
+      "name": "༺ 𝓐𝓛𝓘 𝓝𝓐𝓕𝓘𝓢  ♡",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1796051492757,
+      "updatedAt": 1797772515283,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:128243663417345": {
+      "id": "lid:128243663417345",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1796051805120,
+      "updatedAt": 1797125069049,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:4265439432720": {
+      "id": "lid:4265439432720",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796063905738,
+      "updatedAt": 1796063905738,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:60568333480109": {
+      "id": "lid:60568333480109",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796071293025,
+      "updatedAt": 1796071293025,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:108482770563135": {
+      "id": "lid:108482770563135",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796074994408,
+      "updatedAt": 1796074994408,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212629931222": {
+      "id": "212629931222",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796077079789,
+      "updatedAt": 1796077079789,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:46596167356432": {
+      "id": "lid:46596167356432",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796080837214,
+      "updatedAt": 1796080837214,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:117115990335559": {
+      "id": "lid:117115990335559",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-11-30",
+      "createdAt": 1796080959651,
+      "updatedAt": 1796080959651,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212771877315": {
+      "id": "212771877315",
+      "name": "🤍✨️",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164482421,
+      "updatedAt": 1796164482421,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212726269947": {
+      "id": "212726269947",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164482587,
+      "updatedAt": 1796164482587,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:86578303119532": {
+      "id": "lid:86578303119532",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164484718,
+      "updatedAt": 1796164484718,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212631967422": {
+      "id": "212631967422",
+      "name": "hhhh",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164486929,
+      "updatedAt": 1796164486929,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212708422487": {
+      "id": "212708422487",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164488405,
+      "updatedAt": 1796164488405,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212709020559": {
+      "id": "212709020559",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164488535,
+      "updatedAt": 1796164488535,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:6103685460109": {
+      "id": "lid:6103685460109",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-01",
+      "createdAt": 1796164495711,
+      "updatedAt": 1796164495711,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:26483439489048": {
+      "id": "lid:26483439489048",
+      "name": "GEMER.D.M",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1796207728900,
+      "updatedAt": 1797750986997,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:105210223571179": {
+      "id": "lid:105210223571179",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796207983690,
+      "updatedAt": 1796207983690,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212608986654": {
+      "id": "212608986654",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796210839059,
+      "updatedAt": 1796210839059,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212689143132": {
+      "id": "212689143132",
+      "name": "اسامة",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1796214416349,
+      "updatedAt": 1797433713936,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:188656757252105": {
+      "id": "lid:188656757252105",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796218400266,
+      "updatedAt": 1796218400266,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:74900672934007": {
+      "id": "lid:74900672934007",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796220643218,
+      "updatedAt": 1796220643218,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212727279824": {
+      "id": "212727279824",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796232245251,
+      "updatedAt": 1796232245251,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:97058358870102": {
+      "id": "lid:97058358870102",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796238015719,
+      "updatedAt": 1796238015719,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212698499705": {
+      "id": "212698499705",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796241073010,
+      "updatedAt": 1796241073010,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:36924655976529": {
+      "id": "lid:36924655976529",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796245824351,
+      "updatedAt": 1796245824351,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212646762150": {
+      "id": "212646762150",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796246912716,
+      "updatedAt": 1796246912716,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:35549746315377": {
+      "id": "lid:35549746315377",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-02",
+      "createdAt": 1796247660764,
+      "updatedAt": 1796247660764,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:246475992891464": {
+      "id": "lid:246475992891464",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-03",
+      "createdAt": 1796294611740,
+      "updatedAt": 1796294611740,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212714949011": {
+      "id": "212714949011",
+      "name": "yassin",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-03",
+      "createdAt": 1796304768476,
+      "updatedAt": 1796304768476,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:218566892724409": {
+      "id": "lid:218566892724409",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-03",
+      "createdAt": 1796327223360,
+      "updatedAt": 1796327223360,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:63918156329107": {
+      "id": "lid:63918156329107",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-03",
+      "createdAt": 1796333407261,
+      "updatedAt": 1796333407261,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:39660382347338": {
+      "id": "lid:39660382347338",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-03",
+      "createdAt": 1796334667438,
+      "updatedAt": 1796334667438,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:21389675335917": {
+      "id": "lid:21389675335917",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796365998614,
+      "updatedAt": 1796365998614,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212638154780": {
+      "id": "212638154780",
+      "name": "BOUCHAIB 𝑫𝑬𝑽⃢҉",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796369887452,
+      "updatedAt": 1796369887452,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212633723750": {
+      "id": "212633723750",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796382600478,
+      "updatedAt": 1796382600478,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:113164553326752": {
+      "id": "lid:113164553326752",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796391093441,
+      "updatedAt": 1796391093441,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212628756118": {
+      "id": "212628756118",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796396073247,
+      "updatedAt": 1796396073247,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:5927709180108": {
+      "id": "lid:5927709180108",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796411991663,
+      "updatedAt": 1796411991663,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:147936440766719": {
+      "id": "lid:147936440766719",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796413263357,
+      "updatedAt": 1796413263357,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:100404289392766": {
+      "id": "lid:100404289392766",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796418209677,
+      "updatedAt": 1796418209677,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:67603456372924": {
+      "id": "lid:67603456372924",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-04",
+      "createdAt": 1796423908039,
+      "updatedAt": 1796423908039,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:94867707433213": {
+      "id": "lid:94867707433213",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796436855002,
+      "updatedAt": 1796436855002,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212689022291": {
+      "id": "212689022291",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796453754958,
+      "updatedAt": 1796453754958,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:44616120303650": {
+      "id": "lid:44616120303650",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796458784787,
+      "updatedAt": 1796458784787,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:161761940471993": {
+      "id": "lid:161761940471993",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796473355502,
+      "updatedAt": 1796473355502,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212716661307": {
+      "id": "212716661307",
+      "name": "ssss",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1796476187305,
+      "updatedAt": 1797682301239,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212640575205": {
+      "id": "212640575205",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796483879274,
+      "updatedAt": 1796483879274,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212680878269": {
+      "id": "212680878269",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796488341718,
+      "updatedAt": 1796488341718,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:78929419350259": {
+      "id": "lid:78929419350259",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796488920742,
+      "updatedAt": 1796488920742,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212697510853": {
+      "id": "212697510853",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796490218051,
+      "updatedAt": 1796490218051,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212709104094": {
+      "id": "212709104094",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796496072510,
+      "updatedAt": 1796640759441,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:271550079082606": {
+      "id": "lid:271550079082606",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796498267975,
+      "updatedAt": 1796498267975,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212656592466": {
+      "id": "212656592466",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796498442563,
+      "updatedAt": 1796498442563,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:19727405588489": {
+      "id": "lid:19727405588489",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796498871924,
+      "updatedAt": 1796498871924,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:178989020762258": {
+      "id": "lid:178989020762258",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796501121943,
+      "updatedAt": 1796501121943,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:260485605752996": {
+      "id": "lid:260485605752996",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796502848586,
+      "updatedAt": 1796502848586,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212706926870": {
+      "id": "212706926870",
+      "name": "Xbox",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796503437301,
+      "updatedAt": 1796503437301,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:32376151355584": {
+      "id": "lid:32376151355584",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796504211051,
+      "updatedAt": 1796825862183,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212613204281": {
+      "id": "212613204281",
+      "name": "عــماد",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796508492987,
+      "updatedAt": 1796508492987,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:206717396750343": {
+      "id": "lid:206717396750343",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-05",
+      "createdAt": 1796510524329,
+      "updatedAt": 1796510524329,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:59301301338129": {
+      "id": "lid:59301301338129",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796517681457,
+      "updatedAt": 1796517681457,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:215912888160284": {
+      "id": "lid:215912888160284",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796518172372,
+      "updatedAt": 1796518172372,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212721244714": {
+      "id": "212721244714",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796527247821,
+      "updatedAt": 1796527247821,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212602626001": {
+      "id": "212602626001",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796528741188,
+      "updatedAt": 1796528741188,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:85955834806376": {
+      "id": "lid:85955834806376",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796534520968,
+      "updatedAt": 1796534520968,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:31121433751787": {
+      "id": "lid:31121433751787",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796544701918,
+      "updatedAt": 1796544701918,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:191332891017392": {
+      "id": "lid:191332891017392",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796546553155,
+      "updatedAt": 1796546553155,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:21187744821322": {
+      "id": "lid:21187744821322",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796547689070,
+      "updatedAt": 1796547689070,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:215993989247015": {
+      "id": "lid:215993989247015",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796548810114,
+      "updatedAt": 1796548810114,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:165142230769699": {
+      "id": "lid:165142230769699",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796549693057,
+      "updatedAt": 1796549693057,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:202727573455064": {
+      "id": "lid:202727573455064",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796550978018,
+      "updatedAt": 1796550978018,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:197547557667024": {
+      "id": "lid:197547557667024",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796557464119,
+      "updatedAt": 1796557464119,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:102168682049580": {
+      "id": "lid:102168682049580",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796559814537,
+      "updatedAt": 1796559814537,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:155847770562598": {
+      "id": "lid:155847770562598",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796562787088,
+      "updatedAt": 1796562787088,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:35575381909699": {
+      "id": "lid:35575381909699",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796564917267,
+      "updatedAt": 1796564917267,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212607304763": {
+      "id": "212607304763",
+      "name": "î’",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796566410197,
+      "updatedAt": 1796566410197,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:124997037248583": {
+      "id": "lid:124997037248583",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796567333623,
+      "updatedAt": 1796567333623,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:63179589693675": {
+      "id": "lid:63179589693675",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796568216960,
+      "updatedAt": 1796568216960,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212713922902": {
+      "id": "212713922902",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796571272585,
+      "updatedAt": 1796571272585,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:189563028942983": {
+      "id": "lid:189563028942983",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796571460410,
+      "updatedAt": 1796571460410,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:258128037834815": {
+      "id": "lid:258128037834815",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796572442295,
+      "updatedAt": 1796572442295,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:38608098590928": {
+      "id": "lid:38608098590928",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796580566637,
+      "updatedAt": 1796580566637,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:167946861195415": {
+      "id": "lid:167946861195415",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796587515458,
+      "updatedAt": 1796587515458,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212630929754": {
+      "id": "212630929754",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796588008498,
+      "updatedAt": 1796588008498,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:237057247055876": {
+      "id": "lid:237057247055876",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796595615426,
+      "updatedAt": 1796595615426,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212762041339": {
+      "id": "212762041339",
+      "name": "D",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-06",
+      "createdAt": 1796597336415,
+      "updatedAt": 1796597336415,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212698145199": {
+      "id": "212698145199",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796633574932,
+      "updatedAt": 1796633574932,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:145089129107464": {
+      "id": "lid:145089129107464",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796642457090,
+      "updatedAt": 1796642457090,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212762833987": {
+      "id": "212762833987",
+      "name": "Adam",
+      "limit": 19,
+      "totalUsed": 8,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1796649954948,
+      "updatedAt": 1797678584376,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:149190470545586": {
+      "id": "lid:149190470545586",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796650967181,
+      "updatedAt": 1796650967181,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:38054148448328": {
+      "id": "lid:38054148448328",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796655999054,
+      "updatedAt": 1796655999054,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:61100926198002": {
+      "id": "lid:61100926198002",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796657906761,
+      "updatedAt": 1796657906761,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:49504581607504": {
+      "id": "lid:49504581607504",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796662215415,
+      "updatedAt": 1796662215415,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212698916952": {
+      "id": "212698916952",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796682957327,
+      "updatedAt": 1796682957327,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:46969846280193": {
+      "id": "lid:46969846280193",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-07",
+      "createdAt": 1796686632498,
+      "updatedAt": 1796686632498,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:20366734950521": {
+      "id": "lid:20366734950521",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796690098957,
+      "updatedAt": 1796690098957,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:14453286416627": {
+      "id": "lid:14453286416627",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796690578129,
+      "updatedAt": 1796690578129,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:268341587488927": {
+      "id": "lid:268341587488927",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796728355480,
+      "updatedAt": 1796728355480,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212771317519": {
+      "id": "212771317519",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796738944925,
+      "updatedAt": 1796738944925,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:46162761506963": {
+      "id": "lid:46162761506963",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796739139622,
+      "updatedAt": 1796739139622,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:262319472951356": {
+      "id": "lid:262319472951356",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1796742841179,
+      "updatedAt": 1797119161582,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212725877260": {
+      "id": "212725877260",
+      "name": "Itachi Otchiha",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1796743544985,
+      "updatedAt": 1797721008779,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212778922295": {
+      "id": "212778922295",
+      "name": "Marwan",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796743651554,
+      "updatedAt": 1796743651554,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:83460458840088": {
+      "id": "lid:83460458840088",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796744929394,
+      "updatedAt": 1796744929394,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212728308832": {
+      "id": "212728308832",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796747675830,
+      "updatedAt": 1796747675830,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:159627543064691": {
+      "id": "lid:159627543064691",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796753529733,
+      "updatedAt": 1796753529733,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:217081119297759": {
+      "id": "lid:217081119297759",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796753697361,
+      "updatedAt": 1796753697361,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:117901768044634": {
+      "id": "lid:117901768044634",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796758130161,
+      "updatedAt": 1796758130161,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212695125531": {
+      "id": "212695125531",
+      "name": "alielkhattabi399",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796760031401,
+      "updatedAt": 1796760031401,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:267331934658705": {
+      "id": "lid:267331934658705",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-08",
+      "createdAt": 1796768774573,
+      "updatedAt": 1796768774573,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:185023399502066": {
+      "id": "lid:185023399502066",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796788815328,
+      "updatedAt": 1796788815328,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:250766329696444": {
+      "id": "lid:250766329696444",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796798487545,
+      "updatedAt": 1797001907606,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:99944660742246": {
+      "id": "lid:99944660742246",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796806749267,
+      "updatedAt": 1796806749267,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212726616791": {
+      "id": "212726616791",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796811436535,
+      "updatedAt": 1796811436535,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212716407144": {
+      "id": "212716407144",
+      "name": "عبدالواحد",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796812547784,
+      "updatedAt": 1796812547784,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:160026924732450": {
+      "id": "lid:160026924732450",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796816806856,
+      "updatedAt": 1796816806856,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212750772904": {
+      "id": "212750772904",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796824087761,
+      "updatedAt": 1796824087761,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:235265658462405": {
+      "id": "lid:235265658462405",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796828544429,
+      "updatedAt": 1796828544429,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:1731056410830": {
+      "id": "lid:1731056410830",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796833615826,
+      "updatedAt": 1796833615826,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:17304507158562": {
+      "id": "lid:17304507158562",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796834845918,
+      "updatedAt": 1796834845918,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:7130367168610": {
+      "id": "lid:7130367168610",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796835275399,
+      "updatedAt": 1796835275399,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:41266834309150": {
+      "id": "lid:41266834309150",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-09",
+      "createdAt": 1796839994482,
+      "updatedAt": 1796839994482,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212700510152": {
+      "id": "212700510152",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796862915476,
+      "updatedAt": 1796862915476,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212689648324": {
+      "id": "212689648324",
+      "name": "moudd",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796891382673,
+      "updatedAt": 1796891382673,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212717592325": {
+      "id": "212717592325",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796899750981,
+      "updatedAt": 1796899750981,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:62548145631307": {
+      "id": "lid:62548145631307",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796904640583,
+      "updatedAt": 1796904640583,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212610981983": {
+      "id": "212610981983",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796911954382,
+      "updatedAt": 1796911954382,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:49783318265993": {
+      "id": "lid:49783318265993",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796913657122,
+      "updatedAt": 1796913657122,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:185259907932192": {
+      "id": "lid:185259907932192",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796916367868,
+      "updatedAt": 1796916367868,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212608726697": {
+      "id": "212608726697",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796918572841,
+      "updatedAt": 1796918572841,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212647921895": {
+      "id": "212647921895",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796918679843,
+      "updatedAt": 1796918679843,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212726738342": {
+      "id": "212726738342",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796919249394,
+      "updatedAt": 1796919249394,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:129661271036144": {
+      "id": "lid:129661271036144",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-10",
+      "createdAt": 1796943001313,
+      "updatedAt": 1796943001313,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212722673926": {
+      "id": "212722673926",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796950791027,
+      "updatedAt": 1796950791027,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:7907152281710": {
+      "id": "lid:7907152281710",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796955306022,
+      "updatedAt": 1796955306022,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212701631405": {
+      "id": "212701631405",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796981827893,
+      "updatedAt": 1796981827893,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212603109548": {
+      "id": "212603109548",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796981843475,
+      "updatedAt": 1796981843475,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212720318201": {
+      "id": "212720318201",
+      "name": "Oumar",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796987900099,
+      "updatedAt": 1796987900099,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:131851956048053": {
+      "id": "lid:131851956048053",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796989036658,
+      "updatedAt": 1796989036658,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:87415603621912": {
+      "id": "lid:87415603621912",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796992996647,
+      "updatedAt": 1796992996647,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:112498179104937": {
+      "id": "lid:112498179104937",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796995741926,
+      "updatedAt": 1796995741926,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212691748090": {
+      "id": "212691748090",
+      "name": "Am.Yahya",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796996498806,
+      "updatedAt": 1796996498806,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:110664949485626": {
+      "id": "lid:110664949485626",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1796996681311,
+      "updatedAt": 1796996681311,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212640571512": {
+      "id": "212640571512",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797000142891,
+      "updatedAt": 1797000142891,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:215208010186872": {
+      "id": "lid:215208010186872",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797010343306,
+      "updatedAt": 1797010343306,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:252944079405094": {
+      "id": "lid:252944079405094",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797015972252,
+      "updatedAt": 1797015972252,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:196740389023783": {
+      "id": "lid:196740389023783",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797017030957,
+      "updatedAt": 1797017030957,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:160396359028752": {
+      "id": "lid:160396359028752",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797019824235,
+      "updatedAt": 1797019824235,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:202512724434999": {
+      "id": "lid:202512724434999",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797020028094,
+      "updatedAt": 1797020028094,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212754911859": {
+      "id": "212754911859",
+      "name": "somiko",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797021894939,
+      "updatedAt": 1797021894939,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212698939047": {
+      "id": "212698939047",
+      "name": "Moha",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797024878845,
+      "updatedAt": 1797024878845,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212690948035": {
+      "id": "212690948035",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-11",
+      "createdAt": 1797033212261,
+      "updatedAt": 1797033212261,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212708170293": {
+      "id": "212708170293",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797038013013,
+      "updatedAt": 1797038013013,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212603075318": {
+      "id": "212603075318",
+      "name": "Walid",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797057927735,
+      "updatedAt": 1797057927735,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:234003374313475": {
+      "id": "lid:234003374313475",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797073554621,
+      "updatedAt": 1797073554621,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:49083557371977": {
+      "id": "lid:49083557371977",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797077587996,
+      "updatedAt": 1797077587996,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212707190594": {
+      "id": "212707190594",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797080058001,
+      "updatedAt": 1797080058001,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212716977840": {
+      "id": "212716977840",
+      "name": "abdel aziz",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797081107119,
+      "updatedAt": 1797081107119,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:43590512296021": {
+      "id": "lid:43590512296021",
+      "name": "يوسف",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797081417111,
+      "updatedAt": 1797275485962,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212711361406": {
+      "id": "212711361406",
+      "name": "❤️‍🩹",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797083498095,
+      "updatedAt": 1797083498095,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212725469561": {
+      "id": "212725469561",
+      "name": ".",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797087308795,
+      "updatedAt": 1797087308795,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:74518303400116": {
+      "id": "lid:74518303400116",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797088269383,
+      "updatedAt": 1797088269383,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:117033698066678": {
+      "id": "lid:117033698066678",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797088667523,
+      "updatedAt": 1797088667523,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212710845876": {
+      "id": "212710845876",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797090285201,
+      "updatedAt": 1797090285201,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212675489987": {
+      "id": "212675489987",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797092604027,
+      "updatedAt": 1797092604027,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212690432314": {
+      "id": "212690432314",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797098769199,
+      "updatedAt": 1797098769199,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212726610001": {
+      "id": "212726610001",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797099963100,
+      "updatedAt": 1797099963100,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:118944975298587": {
+      "id": "lid:118944975298587",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797102245300,
+      "updatedAt": 1797102245300,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212703510932": {
+      "id": "212703510932",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-12",
+      "createdAt": 1797113332650,
+      "updatedAt": 1797113332650,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:55903294361747": {
+      "id": "lid:55903294361747",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797124800981,
+      "updatedAt": 1797124800981,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212719730489": {
+      "id": "212719730489",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797156254673,
+      "updatedAt": 1797156254673,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212684837493": {
+      "id": "212684837493",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797162394142,
+      "updatedAt": 1797162394142,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212644794403": {
+      "id": "212644794403",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797169397314,
+      "updatedAt": 1797169397314,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:132405906165864": {
+      "id": "lid:132405906165864",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797175705837,
+      "updatedAt": 1797718220831,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:33282490159302": {
+      "id": "lid:33282490159302",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797180213813,
+      "updatedAt": 1797180213813,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:188296231678172": {
+      "id": "lid:188296231678172",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-13",
+      "createdAt": 1797205232361,
+      "updatedAt": 1797205232361,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:10205345669284": {
+      "id": "lid:10205345669284",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797207146054,
+      "updatedAt": 1797207146054,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:197671742623931": {
+      "id": "lid:197671742623931",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797240114131,
+      "updatedAt": 1797240114131,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:146175487422534": {
+      "id": "lid:146175487422534",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797253314855,
+      "updatedAt": 1797253314855,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:190954849988761": {
+      "id": "lid:190954849988761",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797270294604,
+      "updatedAt": 1797270294604,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:101237462679627": {
+      "id": "lid:101237462679627",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797273198236,
+      "updatedAt": 1797273198236,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:124150509240332": {
+      "id": "lid:124150509240332",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797287368577,
+      "updatedAt": 1797287368577,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:221238798598197": {
+      "id": "lid:221238798598197",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-14",
+      "createdAt": 1797289453471,
+      "updatedAt": 1797289453471,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:122226682650752": {
+      "id": "lid:122226682650752",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797323312741,
+      "updatedAt": 1797323312741,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:256878353317969": {
+      "id": "lid:256878353317969",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797332255232,
+      "updatedAt": 1797332255232,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:58042875924603": {
+      "id": "lid:58042875924603",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797334742241,
+      "updatedAt": 1797334742241,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:79272731500553": {
+      "id": "lid:79272731500553",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797346707196,
+      "updatedAt": 1797346707196,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:223145260773537": {
+      "id": "lid:223145260773537",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797349393187,
+      "updatedAt": 1797349393187,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212720180327": {
+      "id": "212720180327",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797356011101,
+      "updatedAt": 1797356011101,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:150736809775261": {
+      "id": "lid:150736809775261",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797357236937,
+      "updatedAt": 1797357236937,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:172070013001906": {
+      "id": "lid:172070013001906",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797359452313,
+      "updatedAt": 1797359452313,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212724213968": {
+      "id": "212724213968",
+      "name": "😘",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797359726690,
+      "updatedAt": 1797359726690,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212600078228": {
+      "id": "212600078228",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797360436808,
+      "updatedAt": 1797360436808,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:36920293863645": {
+      "id": "lid:36920293863645",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797362092059,
+      "updatedAt": 1797362092059,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:32779794386958": {
+      "id": "lid:32779794386958",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797363007567,
+      "updatedAt": 1797363007567,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:264497524670516": {
+      "id": "lid:264497524670516",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797363325187,
+      "updatedAt": 1797363325187,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212635825413": {
+      "id": "212635825413",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797365569635,
+      "updatedAt": 1797365569635,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:123570604736517": {
+      "id": "lid:123570604736517",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-15",
+      "createdAt": 1797367938127,
+      "updatedAt": 1797367938127,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:28862213841070": {
+      "id": "lid:28862213841070",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797379590080,
+      "updatedAt": 1797379590080,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212603617392": {
+      "id": "212603617392",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797390347238,
+      "updatedAt": 1797390347238,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:234389619343421": {
+      "id": "lid:234389619343421",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797398407570,
+      "updatedAt": 1797398407570,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212701969473": {
+      "id": "212701969473",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797415218701,
+      "updatedAt": 1797415218701,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:200794703933619": {
+      "id": "lid:200794703933619",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797425973987,
+      "updatedAt": 1797425973987,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212629159744": {
+      "id": "212629159744",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797428634707,
+      "updatedAt": 1797428634707,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:233298982899737": {
+      "id": "lid:233298982899737",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797431657956,
+      "updatedAt": 1797431657956,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:255495357120596": {
+      "id": "lid:255495357120596",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797436022421,
+      "updatedAt": 1797436022421,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:36950140518613": {
+      "id": "lid:36950140518613",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797437475871,
+      "updatedAt": 1797437475871,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212719036282": {
+      "id": "212719036282",
+      "name": "ALL HAMDE LLHE",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797441466780,
+      "updatedAt": 1797802071552,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:265575158775942": {
+      "id": "lid:265575158775942",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797442625909,
+      "updatedAt": 1797442625909,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:56969117343814": {
+      "id": "lid:56969117343814",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797444962415,
+      "updatedAt": 1797444962415,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:261722757713944": {
+      "id": "lid:261722757713944",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797446198009,
+      "updatedAt": 1797446198009,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:260696562483285": {
+      "id": "lid:260696562483285",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797447345722,
+      "updatedAt": 1797447345722,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:142254165459033": {
+      "id": "lid:142254165459033",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797449812908,
+      "updatedAt": 1797449812908,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:177206827417670": {
+      "id": "lid:177206827417670",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797454194813,
+      "updatedAt": 1797454194813,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:90989435822334": {
+      "id": "lid:90989435822334",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797454607161,
+      "updatedAt": 1797454607161,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:262620758163478": {
+      "id": "lid:262620758163478",
+      "name": "🤍OTHMAN🪽",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797455899589,
+      "updatedAt": 1797455899589,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212711783585": {
+      "id": "212711783585",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797456458767,
+      "updatedAt": 1797456458767,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:60520988201086": {
+      "id": "lid:60520988201086",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797457017322,
+      "updatedAt": 1797457017322,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:124652852650217": {
+      "id": "lid:124652852650217",
+      "name": "😍🥰😘",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-16",
+      "createdAt": 1797464505054,
+      "updatedAt": 1797464505054,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:276205622325360": {
+      "id": "lid:276205622325360",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797469108007,
+      "updatedAt": 1797469108007,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:278232746180782": {
+      "id": "lid:278232746180782",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797470237849,
+      "updatedAt": 1797470237849,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212724834649": {
+      "id": "212724834649",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797492740657,
+      "updatedAt": 1797492740657,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:273847416799232": {
+      "id": "lid:273847416799232",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797498587251,
+      "updatedAt": 1797498587251,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:15918004465912": {
+      "id": "lid:15918004465912",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797506017095,
+      "updatedAt": 1797506017095,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212626752907": {
+      "id": "212626752907",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797509464065,
+      "updatedAt": 1797509464065,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212635847803": {
+      "id": "212635847803",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797512829622,
+      "updatedAt": 1797512829622,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:257767411552354": {
+      "id": "lid:257767411552354",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797527734577,
+      "updatedAt": 1797527734577,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:258523426496738": {
+      "id": "lid:258523426496738",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797528182444,
+      "updatedAt": 1797528182444,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:111815933583405": {
+      "id": "lid:111815933583405",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797530904823,
+      "updatedAt": 1797530904823,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212621180275": {
+      "id": "212621180275",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797532638259,
+      "updatedAt": 1797532638259,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:241450864386194": {
+      "id": "lid:241450864386194",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797537153255,
+      "updatedAt": 1797844294130,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:8186945912871": {
+      "id": "lid:8186945912871",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797537375179,
+      "updatedAt": 1797537375179,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:92583103611127": {
+      "id": "lid:92583103611127",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797538906862,
+      "updatedAt": 1797538906862,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212712146595": {
+      "id": "212712146595",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797539483496,
+      "updatedAt": 1797539483496,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:34003709108478": {
+      "id": "lid:34003709108478",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797547373697,
+      "updatedAt": 1797547373697,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:9384553934985": {
+      "id": "lid:9384553934985",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-17",
+      "createdAt": 1797548856680,
+      "updatedAt": 1797548856680,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:275196472774707": {
+      "id": "lid:275196472774707",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797553323858,
+      "updatedAt": 1797553323858,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:145750168178692": {
+      "id": "lid:145750168178692",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797557265714,
+      "updatedAt": 1797557265714,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:205119870238730": {
+      "id": "lid:205119870238730",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797592015861,
+      "updatedAt": 1797592015861,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212690488434": {
+      "id": "212690488434",
+      "name": "Adam",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797598624688,
+      "updatedAt": 1797598624688,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:10458446704837": {
+      "id": "lid:10458446704837",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797604576451,
+      "updatedAt": 1797604576451,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212638964238": {
+      "id": "212638964238",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797608101060,
+      "updatedAt": 1797608101060,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212630763910": {
+      "id": "212630763910",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797621136886,
+      "updatedAt": 1797621136886,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:112606308208790": {
+      "id": "lid:112606308208790",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797621301917,
+      "updatedAt": 1797621301917,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212687141103": {
+      "id": "212687141103",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797634987359,
+      "updatedAt": 1797634987359,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:13812916855019": {
+      "id": "lid:13812916855019",
+      "name": "ALI.ED",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-18",
+      "createdAt": 1797635885627,
+      "updatedAt": 1797635885627,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:246278306938980": {
+      "id": "lid:246278306938980",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797658883665,
+      "updatedAt": 1797658883665,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:203667969933327": {
+      "id": "lid:203667969933327",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797686236934,
+      "updatedAt": 1797686236934,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:24602411565258": {
+      "id": "lid:24602411565258",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797688262197,
+      "updatedAt": 1797688262197,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212637729688": {
+      "id": "212637729688",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797689343376,
+      "updatedAt": 1797689343376,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:212696058355930": {
+      "id": "lid:212696058355930",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797690727493,
+      "updatedAt": 1797690727493,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212717804028": {
+      "id": "212717804028",
+      "name": "ismailDeaf",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797705460152,
+      "updatedAt": 1797816212386,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212705327008": {
+      "id": "212705327008",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797707078406,
+      "updatedAt": 1797707078406,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212787810670": {
+      "id": "212787810670",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797708108349,
+      "updatedAt": 1797708108349,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212717296582": {
+      "id": "212717296582",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797710891162,
+      "updatedAt": 1797710891162,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:90637298864329": {
+      "id": "lid:90637298864329",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797720520394,
+      "updatedAt": 1797720520394,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:160357653971002": {
+      "id": "lid:160357653971002",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-19",
+      "createdAt": 1797724373730,
+      "updatedAt": 1797724373730,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:2263951126610": {
+      "id": "lid:2263951126610",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797726856015,
+      "updatedAt": 1797726856015,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212634180108": {
+      "id": "212634180108",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797731349702,
+      "updatedAt": 1797731349702,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:5588490703052": {
+      "id": "lid:5588490703052",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797751574093,
+      "updatedAt": 1797751574093,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:223072716112042": {
+      "id": "lid:223072716112042",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797775883690,
+      "updatedAt": 1797775883690,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:187505437581427": {
+      "id": "lid:187505437581427",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797775885269,
+      "updatedAt": 1797775885269,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:154086766821469": {
+      "id": "lid:154086766821469",
+      "name": "Rachid",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797776031682,
+      "updatedAt": 1797776031682,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:99518871781544": {
+      "id": "lid:99518871781544",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797776159066,
+      "updatedAt": 1797776159066,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212606103429": {
+      "id": "212606103429",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797777426106,
+      "updatedAt": 1797777426106,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:38170129371337": {
+      "id": "lid:38170129371337",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797778051158,
+      "updatedAt": 1797778051158,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:9329407217865": {
+      "id": "lid:9329407217865",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797778436811,
+      "updatedAt": 1797778436811,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:272022122807486": {
+      "id": "lid:272022122807486",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797778589489,
+      "updatedAt": 1797778589489,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:40003543560307": {
+      "id": "lid:40003543560307",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797779596653,
+      "updatedAt": 1797779596653,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:138285263380497": {
+      "id": "lid:138285263380497",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797782043870,
+      "updatedAt": 1797782043870,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:15548066873351": {
+      "id": "lid:15548066873351",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797782458503,
+      "updatedAt": 1797782458503,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212702634172": {
+      "id": "212702634172",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797784491992,
+      "updatedAt": 1797784491992,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212774718701": {
+      "id": "212774718701",
+      "name": "ANAS",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797784798890,
+      "updatedAt": 1797784798890,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212710590368": {
+      "id": "212710590368",
+      "name": "ـmhaniـadamـ",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797784970683,
+      "updatedAt": 1797784970683,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:245221711417533": {
+      "id": "lid:245221711417533",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797786292509,
+      "updatedAt": 1797786292509,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:30966764552336": {
+      "id": "lid:30966764552336",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797787967236,
+      "updatedAt": 1797787967236,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212608291432": {
+      "id": "212608291432",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797788893326,
+      "updatedAt": 1797788893326,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212634514422": {
+      "id": "212634514422",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797789695274,
+      "updatedAt": 1797789695274,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:143645785198636": {
+      "id": "lid:143645785198636",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797790019834,
+      "updatedAt": 1797790019834,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:161929108684848": {
+      "id": "lid:161929108684848",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797791848809,
+      "updatedAt": 1797791848809,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:36730862342308": {
+      "id": "lid:36730862342308",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797791854093,
+      "updatedAt": 1797791854093,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:25847968866323": {
+      "id": "lid:25847968866323",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797791889799,
+      "updatedAt": 1797791889799,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:243710067495147": {
+      "id": "lid:243710067495147",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797792278520,
+      "updatedAt": 1797792278520,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:46085217251367": {
+      "id": "lid:46085217251367",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797793236233,
+      "updatedAt": 1797793236233,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212717365533": {
+      "id": "212717365533",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797793385184,
+      "updatedAt": 1797793385184,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:137091447038000": {
+      "id": "lid:137091447038000",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797793541311,
+      "updatedAt": 1797793541311,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212646984692": {
+      "id": "212646984692",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797794343962,
+      "updatedAt": 1797794343962,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:73087894728741": {
+      "id": "lid:73087894728741",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797794435483,
+      "updatedAt": 1797794435483,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:28287392841793": {
+      "id": "lid:28287392841793",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797796707492,
+      "updatedAt": 1797796707492,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212704779162": {
+      "id": "212704779162",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797801519389,
+      "updatedAt": 1797801519389,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:1739528917237": {
+      "id": "lid:1739528917237",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797801980204,
+      "updatedAt": 1797801980204,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212703661667": {
+      "id": "212703661667",
+      "name": "عبدالله",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797802914066,
+      "updatedAt": 1797802914066,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:102242468270226": {
+      "id": "lid:102242468270226",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797805853963,
+      "updatedAt": 1797805853963,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:47408100733174": {
+      "id": "lid:47408100733174",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-20",
+      "createdAt": 1797810112500,
+      "updatedAt": 1797810112500,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:206258070155492": {
+      "id": "lid:206258070155492",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797817353927,
+      "updatedAt": 1797817353927,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212694159027": {
+      "id": "212694159027",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797832110627,
+      "updatedAt": 1797832110627,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212603822884": {
+      "id": "212603822884",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797848336021,
+      "updatedAt": 1797848336021,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:100421184032802": {
+      "id": "lid:100421184032802",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797851968409,
+      "updatedAt": 1797851968409,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:70583945568393": {
+      "id": "lid:70583945568393",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797854812310,
+      "updatedAt": 1797854812310,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:130017837195352": {
+      "id": "lid:130017837195352",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797857811493,
+      "updatedAt": 1797857811493,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "212711808739": {
+      "id": "212711808739",
+      "name": "aicha 🍁",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797863207900,
+      "updatedAt": 1797863207900,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    },
+    "lid:157784901427430": {
+      "id": "lid:157784901427430",
+      "name": "User",
+      "limit": 25,
+      "totalUsed": 0,
+      "lastResetPeriod": "2026-12-21",
+      "createdAt": 1797867979253,
+      "updatedAt": 1797867979253,
+      "premium": {
+        "active": false,
+        "permanent": false,
+        "expiresAt": null,
+        "grantedAt": null,
+        "grantedBy": null
+      }
+    }
+  }
+}

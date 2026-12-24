@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "freeDay": 6,
+  "premDay": 30,
+  "day": "2026-12-21",
+  "users": {
+    "212715388743": 2
+  },
+  "stats": {
+    "pollinations": {
+      "ok": 0,
+      "fail": 1
+    },
+    "horde": {
+      "ok": 2,
+      "fail": 0
+    }
+  },
+  "paused": {
+    "pollinations": 1797897600000
+  },
+  "total": 2
+}

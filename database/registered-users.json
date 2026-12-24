@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updatedAt": 1796342451228,
+  "users": {
+    "212715388743": {
+      "id": "212715388743",
+      "jid": "212715388743@s.whatsapp.net",
+      "lid": "186939307217128",
+      "phone": "212715388743",
+      "name": "Ali",
+      "age": 21,
+      "country": "Morocco",
+      "bio": "Love music",
+      "registeredAt": 1796342371888,
+      "updatedAt": 1796342372450,
+      "source": "command",
+      "contactSynced": true,
+      "contactSyncAt": 1796342372450,
+      "contactSyncStatus": "synced",
+      "contactSyncError": ""
+    }
+  },
+  "links": {
+    "186939307217128": "212715388743",
+    "155062009655390": "212760664363"
+  }
+}

@@ -1,0 +1,8 @@
+This folder is based on the voip package of HIROBOT by HirooSy (https://github.com/HirooSy/HIROBOT),
+used under the HIROBOT License (see LICENSE-HIROBOT.txt): personal, non-commercial use only,
+no redistribution, attribution required.
+Changes made for Saziki Bot:
+  - media/WaAudioEngine.js: import decodePcm16 from '@hiroosy/baileys-lite/ffmpeg' instead of 'hiro/ffmpeg'
+  - shim/baileys-resolve.js: '@hiroosy/baileys-lite' added as the first candidate
+  - index.js: import axios from the 'axios' package instead of 'hiro/axios'
+  - media/WaVideoEngine.js, media/WaAudioEngine.js: FFMPEG_BIN honours the FFMPEG_PATH environment variable
