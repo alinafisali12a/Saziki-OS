@@ -5,6 +5,7 @@ import crypto from 'node:crypto'
 import { execFile } from 'node:child_process'
 import logger from '../lib/print.js'
 import { downloadQueue, enqueue } from '../lib/queue.js'
+import { runWithLadder } from '../lib/ytladder.js'
 
 // ───────────── settings ─────────────
 const MAX_RESULTS = 10
@@ -112,7 +113,7 @@ const getFfmpeg = async () => {
 
 // YouTube now needs a JavaScript runtime for signature solving; Node is already here.
 // If the yt-dlp build is too old to know the option, retry without it.
-const ytRun = async (ytdlp, args, opts) => {
+const ytRunOnce = async (ytdlp, args, opts) => {
   try {
     return await run(ytdlp, ['--js-runtimes', `node:${process.execPath}`, ...args], opts)
   } catch (err) {
@@ -122,6 +123,8 @@ const ytRun = async (ytdlp, args, opts) => {
     throw err
   }
 }
+// YouTube blocks datacenter IPs: retry with other clients / no cookies / looser format.
+const ytRun = (ytdlp, args, opts) => runWithLadder((a) => ytRunOnce(ytdlp, a, opts), args, { looseFormat: args.includes('-x') ? 'ba/b/ba*' : 'bv*+ba/b/ba*' })
 
 const baseArgs = () => {
   const args = ['--no-warnings', '--no-playlist', '--no-cache-dir', '--socket-timeout', '20', '--retries', '3']

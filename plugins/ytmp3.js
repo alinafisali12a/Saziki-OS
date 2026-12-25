@@ -4,6 +4,7 @@ import path from 'path'
 import fs from 'fs'
 import config from '../config.js'
 import logger from '../lib/print.js'
+import { runWithLadder } from '../lib/ytladder.js'
 
 const execFilePromise = promisify(execFile)
 
@@ -94,20 +95,20 @@ let handler = async (m, { conn, args, usedPrefix, command }) => {
     commonArgs.push('--cookies', cookiesFile)
   }
 
-  const argsWithJs = ['--js-runtimes', `node:${process.execPath}`, ...commonArgs, '--', url]
-  const argsWithoutJs = [...commonArgs, '--', url]
-
   try {
     logger.info(`[YTMP3] Starting download for: ${url}`)
-    try {
-      await execFilePromise(YTDLP, argsWithJs, { timeout: 180000 })
-    } catch (err) {
-      if (/no such option|unrecognized arguments/i.test(String(err?.stderr || err?.message || ''))) {
-        await execFilePromise(YTDLP, argsWithoutJs, { timeout: 180000 })
-      } else {
+    const runOnce = async (a) => {
+      try {
+        return await execFilePromise(YTDLP, ['--js-runtimes', `node:${process.execPath}`, ...a], { timeout: 180000 })
+      } catch (err) {
+        if (/no such option|unrecognized arguments/i.test(String(err?.stderr || err?.message || ''))) {
+          return await execFilePromise(YTDLP, a, { timeout: 180000 })
+        }
         throw err
       }
     }
+    // YouTube blocks datacenter IPs: retry with other clients / no cookies / looser format.
+    await runWithLadder(runOnce, [...commonArgs, '--', url], { looseFormat: 'ba/b/ba*' })
 
     const filePath = findAudioFile(TEMP_DIR, prefix)
     if (!filePath) {
