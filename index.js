@@ -1,3 +1,4 @@
+import './lib/ffbin.js'
 import makeWASocket, {
   useMultiFileAuthState,
   fetchLatestBaileysVersion,
