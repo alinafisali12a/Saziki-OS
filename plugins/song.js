@@ -124,7 +124,7 @@ const ytRunOnce = async (ytdlp, args, opts) => {
   }
 }
 // YouTube blocks datacenter IPs: retry with other clients / no cookies / looser format.
-const ytRun = (ytdlp, args, opts) => runWithLadder((a) => ytRunOnce(ytdlp, a, opts), args, { looseFormat: args.includes('-x') ? 'ba/b/ba*' : 'bv*+ba/b/ba*' })
+const ytRun = (ytdlp, args, opts) => runWithLadder((a) => ytRunOnce(ytdlp, a, opts), args, { looseFormat: args.includes('-x') ? 'ba/b/ba*' : 'b/bv*+ba' })
 
 const baseArgs = () => {
   const args = ['--no-warnings', '--no-playlist', '--no-cache-dir', '--socket-timeout', '20', '--retries', '3']
