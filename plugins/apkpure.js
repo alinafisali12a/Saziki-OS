@@ -1,4 +1,5 @@
-import { createReadStream } from 'node:fs'
+import { createReadStream, rmSync } from 'node:fs'
+import path from 'node:path'
 import { randomBytes } from 'node:crypto'
 import {
   ApkError,
@@ -7,12 +8,15 @@ import {
   apkDownload,
   apkFetchFile,
   removeFile,
+  freeDiskBytes,
+  tempDir,
   formatBytes,
   formatSpeed,
   formatEta
 } from '../lib/apkpure.js'
 import { safeUnlink, tmpFile } from '../lib/downloader.js'
 import logger from '../lib/print.js'
+import { inspectXapk, unpackXapk } from '../lib/xapk.js'
 
 const SESSION_TTL = 2 * 60 * 1000
 const MAX_RESULTS = 7
@@ -353,6 +357,80 @@ const sendApk = async (conn, m, result, app) => {
   }
 }
 
+const WA_FILE_LIMIT = 2000 * 1024 * 1024 // WhatsApp documents max ~2 GB
+
+const sendFileDoc = async (conn, m, { file, fileName, mime, caption }) => {
+  const stream = createReadStream(file)
+  stream.on('error', (err) => logger.warn(`APKPure file stream error: ${err.message}`))
+  try {
+    await conn.sendMessage(m.chat, { document: { stream }, mimetype: mime, fileName, caption }, quotedOption(m))
+  } catch (err) {
+    stream.destroy()
+    throw err
+  }
+}
+
+// XAPK with ONE base APK (+ optional OBB): send APK and OBB as separate files.
+// XAPK with split APKs (config.*.apk): keep the bundle (needs an XAPK/SAI installer).
+const sendPackage = async (conn, m, result, app) => {
+  if (result.kind !== 'xapk') return sendApk(conn, m, result, app)
+
+  let info = null
+  try { info = await inspectXapk(result.file) } catch (err) {
+    logger.warn(`APKPure xapk inspect failed: ${err.message}`)
+    return sendApk(conn, m, result, app)
+  }
+  if (!info.single) return sendApk(conn, m, result, app)
+
+  const need = info.base.usize + info.obbs.reduce((a, e) => a + e.usize, 0)
+  const root = tempDir()
+  if (freeDiskBytes(root) < need + 64 * 1024 * 1024) {
+    logger.warn('APKPure: not enough disk to unpack XAPK, sending the bundle')
+    return sendApk(conn, m, result, app)
+  }
+
+  const dir = path.join(root, `xapk_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`)
+  try {
+    const files = await unpackXapk(result.file, info, dir)
+    removeFile(result.file) // free the bundle before uploading
+    const pkg = info.pkg || app?.pkg || 'app'
+    const title = app?.title || info.manifest?.name || pkg
+    const version = app?.version || info.manifest?.version_name || ''
+    const total = files.length
+
+    let i = 0
+    for (const f of files) {
+      i += 1
+      if (f.size > WA_FILE_LIMIT) {
+        await m.reply(`〘 ✕ 〙 *${f.fileName}* is ${formatBytes(f.size)}: over WhatsApp's 2 GB file limit, skipped.`).catch(() => {})
+        continue
+      }
+      const lines = [
+        `⌘ *${f.kind === 'apk' ? '𝗔𝗣𝗞' : '𝗢𝗕𝗕'} ${i}/${total}* ⌘`,
+        '',
+        `> ◈ *App:* ${clip(title, 50)}`,
+        ...(version ? [`> ◈ *Version:* v${clip(version, 24)}`] : []),
+        `> ◈ *File:* ${line(f.fileName)}`,
+        `> ◈ *Size:* ${formatBytes(f.size)}`,
+        ''
+      ]
+      if (f.kind === 'apk') {
+        lines.push(total > 1 ? '▷ _Install this APK AFTER copying the OBB file(s)._' : '▷ _Enable Unknown Sources to install._')
+      } else {
+        lines.push(`▷ _Copy to_ *Android/obb/${pkg}/* _keeping the exact file name._`)
+      }
+      await sendFileDoc(conn, m, {
+        file: f.file,
+        fileName: f.fileName,
+        mime: f.kind === 'apk' ? 'application/vnd.android.package-archive' : 'application/octet-stream',
+        caption: lines.join('\n')
+      })
+    }
+  } finally {
+    try { rmSync(dir, { recursive: true, force: true }) } catch {}
+  }
+}
+
 const handleSelection = async (m, conn, session, number) => {
   const app = session.apps[number - 1]
   if (!app) {
@@ -413,7 +491,7 @@ const handleSelection = async (m, conn, session, number) => {
       ].join('\n')
     )
 
-    await sendApk(conn, m, result, app)
+    await sendPackage(conn, m, result, app)
 
     await editStatus(
       conn,
@@ -602,9 +680,9 @@ let handler = async (m, { conn, command, args, usedPrefix }) => {
   await handleSelection(m, conn, session, number)
 }
 
-handler.help = ['apkpure <app>']
+handler.help = ['apk <app>', 'apkpure <app>']
 handler.tags = ['downloader', 'tools']
-handler.command = ['apkpure']
+handler.command = ['apkpure', 'apk', 'apkdl', 'apksearch']
 handler.all = true
 handler.cooldown = 5000
 
